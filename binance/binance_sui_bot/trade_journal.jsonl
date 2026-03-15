@@ -1,0 +1,12 @@
+{"ts": "2026-03-11T14:30:00.400326+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 0.9801, "quantity": 571.6, "tp_price": 1.0144, "sl_price": 0.9687}
+{"ts": "2026-03-11T15:15:00.353355+00:00", "type": "close", "symbol": "SUIUSDC", "reason": "stop_loss", "entry_price": 0.9801, "tp_price": 1.0144, "sl_price": 0.9687, "close_price": 0.969}
+{"ts": "2026-03-11T19:00:00.464187+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 0.9916, "quantity": 566.1, "tp_price": 1.0263, "sl_price": 0.9801}
+{"ts": "2026-03-11T19:00:00.464575+00:00", "type": "close", "symbol": "SUIUSDC", "reason": "stop_loss", "entry_price": 0.9916, "tp_price": 1.0263, "sl_price": 0.9801, "close_price": 0.9916}
+{"ts": "2026-03-12T12:30:00.410987+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 0.9853, "quantity": 576.4, "tp_price": 1.0197, "sl_price": 0.974}
+{"ts": "2026-03-12T23:00:00.497214+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 0.9808, "quantity": 1145.1, "tp_price": 1.0151, "sl_price": 0.9751}
+{"ts": "2026-03-13T00:30:00.531504+00:00", "type": "close", "symbol": "SUIUSDC", "reason": "take_profit", "entry_price": 0.9808, "tp_price": 1.0151, "sl_price": 0.9751, "close_price": 1.0151}
+{"ts": "2026-03-13T01:15:00.386849+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 1.0134, "quantity": 534.5, "tp_price": 1.0488, "sl_price": 1.0012}
+{"ts": "2026-03-13T10:00:00.580709+00:00", "type": "close", "symbol": "SUIUSDC", "reason": "take_profit", "entry_price": 1.0134, "tp_price": 1.0488, "sl_price": 1.0012, "close_price": 1.0488}
+{"ts": "2026-03-13T13:45:00.345572+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 1.0491, "quantity": 760.9, "tp_price": 1.0858, "sl_price": 1.0405}
+{"ts": "2026-03-13T14:00:00.589453+00:00", "type": "close", "symbol": "SUIUSDC", "reason": "stop_loss", "entry_price": 1.0491, "tp_price": 1.0858, "sl_price": 1.0405, "close_price": 1.0405}
+{"ts": "2026-03-14T22:45:00.351240+00:00", "type": "open", "symbol": "SUIUSDC", "entry_price": 0.9941, "quantity": 1916.4, "tp_price": 1.0288, "sl_price": 0.9907}
