@@ -1,0 +1,20 @@
+[0;1;32m●[0m binance-sui-bot.service - Binance SUI Trading Bot
+     Loaded: loaded (]8;;file://ubuntu-4gb-nbg1-1/etc/systemd/system/binance-sui-bot.service/etc/systemd/system/binance-sui-bot.service]8;;; [0;1;38;5;185mdisabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Sun 2026-03-15 14:20:03 UTC; 1min 20s ago
+   Main PID: 101124 (python)
+      Tasks: 2 (limit: 4538)
+     Memory: 52.2M (peak: 144.4M)
+        CPU: 795ms
+     CGroup: /system.slice/binance-sui-bot.service
+             └─[0;38;5;245m101124 /root/trading_bots/binance/binance_sui_bot/.venv/bin/python -m scripts.run_bot[0m
+
+Mar 15 14:20:03 ubuntu-4gb-nbg1-1 systemd[1]: Started binance-sui-bot.service - Binance SUI Trading Bot.
+Mar 15 14:20:04 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:04 | INFO | binance_sui_bot | Bot startup initiated
+Mar 15 14:20:04 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:04 | INFO | binance_sui_bot | Reconciliation result: {'status': 'ok', 'message': 'reconciliation placeholder'}
+Mar 15 14:20:04 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:04 | INFO | binance_sui_bot | Loaded symbol context: SymbolContext(symbol=SUIUSDC, step_size=0.1, tick_size=0.0001, min_notional=5.0)
+Mar 15 14:20:04 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:04 | INFO | binance_sui_bot | Bot startup completed
+Mar 15 14:20:05 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:05 | INFO | binance_sui_bot | Historical candles preloaded
+Mar 15 14:20:06 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:06 | INFO | binance_sui_bot | Backfilled latest closed candles via REST
+Mar 15 14:20:06 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:06 | INFO | binance_sui_bot | BOT HEARTBEAT OK | open_position=False | trades_today=0
+Mar 15 14:20:36 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:20:36 | INFO | binance_sui_bot | BOT HEARTBEAT OK | open_position=False | trades_today=0
+Mar 15 14:21:06 ubuntu-4gb-nbg1-1 python[101124]: 2026-03-15 14:21:06 | INFO | binance_sui_bot | BOT HEARTBEAT OK | open_position=False | trades_today=0
