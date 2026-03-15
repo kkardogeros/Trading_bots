@@ -13,3 +13,4 @@ data/
 .DS_Store
 *.swp
 *.save
+binance/binance_sui_bot/bot_status.json
