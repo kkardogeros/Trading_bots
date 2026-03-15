@@ -7,7 +7,7 @@ import httpx
 from app.config import settings
 
 
-STATUS_FILE = Path("/root/binance_sui_bot/bot_status.json")
+STATUS_FILE = Path("/root/trading_bots/binance/binance_sui_bot/bot_status.json")
 
 
 def load_status_text() -> str:

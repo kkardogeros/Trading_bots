@@ -272,7 +272,7 @@ class TradingBot:
             await asyncio.sleep(settings.HEARTBEAT_INTERVAL_SEC)
 
     def write_status_snapshot(self) -> None:
-        snapshot_file = Path("/root/binance_sui_bot/bot_status.json")
+        snapshot_file = Path("/root/trading_bots/binance/binance_sui_bot/bot_status.json")
 
         data = {
             "ts": datetime.now(UTC).isoformat(),

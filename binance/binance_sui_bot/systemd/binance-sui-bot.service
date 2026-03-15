@@ -5,8 +5,8 @@ After=network.target
 [Service]
 Type=simple
 User=root
-WorkingDirectory=/root/binance_sui_bot
-ExecStart=/root/binance_sui_bot/.venv/bin/python -m scripts.run_bot
+WorkingDirectory=/root/trading_bots/binance/binance_sui_bot
+ExecStart=/root/trading_bots/binance/binance_sui_bot/.venv/bin/python -m scripts.run_bot
 Restart=always
 RestartSec=5
 Environment="PYTHONUNBUFFERED=1"

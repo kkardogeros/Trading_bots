@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import datetime
 
 
-JOURNAL_FILE = Path("/root/binance_sui_bot/trade_journal.jsonl")
+JOURNAL_FILE = Path("/root/trading_bots/binance/binance_sui_bot/trade_journal.jsonl")
 
 
 def load_events():
