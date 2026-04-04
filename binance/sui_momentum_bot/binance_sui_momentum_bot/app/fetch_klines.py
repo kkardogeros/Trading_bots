@@ -1,10 +1,11 @@
+import sys
 import requests
 import pandas as pd
 import time
 
 BASE_URL = "https://api.binance.com/api/v3/klines"
 
-SYMBOL = "SUIUSDC"
+SYMBOL = sys.argv[1] if len(sys.argv) > 1 else "SUIUSDC"
 INTERVAL = "3m"
 LIMIT = 1000
 
@@ -25,12 +26,10 @@ def fetch_klines(symbol, interval, end_time=None):
 
 
 def download_full_history():
-
     all_rows = []
     end_time = None
 
     while True:
-
         data = fetch_klines(SYMBOL, INTERVAL, end_time)
 
         if not data:
@@ -40,7 +39,6 @@ def download_full_history():
 
         print("Downloaded candles:", len(all_rows))
 
-        # πάμε πιο πίσω στον χρόνο
         end_time = data[0][0] - 1
 
         time.sleep(0.2)
@@ -48,7 +46,6 @@ def download_full_history():
         if len(data) < LIMIT:
             break
 
-        # safety stop ~1 έτος
         if len(all_rows) > 60000:
             break
 
@@ -85,10 +82,9 @@ def download_full_history():
 
 
 if __name__ == "__main__":
-
     df = download_full_history()
 
-    path = "data/raw/SUIUSDC_3m.csv"
+    path = f"data/raw/{SYMBOL}_3m.csv"
 
     df.to_csv(path, index=False)
 
